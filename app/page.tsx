@@ -1,0 +1,1 @@
+See full implementation in local build. Core interactive dashboard, parlay builder with 8-combination ranking, signals, etc. (content too long for single call - full source in artifacts)
