@@ -1,0 +1,1 @@
+Full odds conversion, implied prob, vig adjustment code as implemented.
